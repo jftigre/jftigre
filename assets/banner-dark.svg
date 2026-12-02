@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="João Tigre. Engenharia de Software no IFPB, desenvolvimento Full Stack e Consultor de Projetos na UniSigma.">
+  <defs>
+    <pattern id="dots-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#F1F1EC" fill-opacity="0.07" />
+    </pattern>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="16" fill="#0D1117" stroke="#21262D" stroke-width="1" />
+
+  <!-- Subtle Dot Grid on Right Half -->
+  <rect x="600" y="1" width="598" height="298" rx="16" fill="url(#dots-dark)" />
+
+  <!-- Left Column: Editorial Identity -->
+  <text x="64" y="130" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="72" font-weight="900" letter-spacing="-2" fill="#F1F1EC">JOÃO</text>
+  <rect x="276" y="119" width="96" height="5" rx="2.5" fill="#22C55E" />
+
+  <text x="64" y="202" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="72" font-weight="900" letter-spacing="-1.5" fill="none" stroke="#F1F1EC" stroke-width="2.2">TIGRE</text>
+
+  <line x1="64" y1="228" x2="740" y2="228" stroke="#21262D" stroke-width="1.5" />
+
+  <polygon points="64,253 69,248 74,253 69,258" fill="#22C55E" />
+  <text x="86" y="258" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5">
+    <tspan fill="#E6EDF3">Engenharia de Software · IFPB</tspan><tspan fill="#484F58">&#160;&#160;/&#160;&#160;</tspan><tspan fill="#8B949E">Full Stack · UniSigma Consultoria</tspan>
+  </text>
+
+  <!-- Right Column: Minimalist Code Card -->
+  <rect x="784" y="52" width="352" height="196" rx="14" fill="#161B22" stroke="#30363D" stroke-width="1" />
+  <circle cx="806" cy="70" r="4.5" fill="#30363D" />
+  <circle cx="821" cy="70" r="4.5" fill="#30363D" />
+  <circle cx="836" cy="70" r="4.5" fill="#22C55E" />
+  <text x="1116" y="74" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#8B949E">profile.ts</text>
+  <line x1="784" y1="88" x2="1136" y2="88" stroke="#21262D" stroke-width="1" />
+
+  <text x="804" y="114" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
+    <tspan fill="#79C0FF">const</tspan> <tspan fill="#E6EDF3">dev</tspan> <tspan fill="#8B949E">=</tspan> <tspan fill="#8B949E">{</tspan>
+  </text>
+  <text x="820" y="138" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
+    <tspan fill="#8B949E">curso:</tspan> <tspan fill="#22C55E">"Eng. Software · IFPB"</tspan><tspan fill="#8B949E">,</tspan>
+  </text>
+  <text x="820" y="162" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
+    <tspan fill="#8B949E">cargo:</tspan> <tspan fill="#22C55E">"Consultor de Projetos · UniSigma"</tspan><tspan fill="#8B949E">,</tspan>
+  </text>
+  <text x="820" y="186" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
+    <tspan fill="#8B949E">foco:</tspan> <tspan fill="#22C55E">"Full Stack &amp; Dados"</tspan><tspan fill="#8B949E">,</tspan>
+  </text>
+  <text x="820" y="210" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
+    <tspan fill="#8B949E">stack:</tspan> <tspan fill="#8B949E">[</tspan><tspan fill="#A5D6FF">"Next.js"</tspan><tspan fill="#8B949E">,</tspan> <tspan fill="#A5D6FF">"TS"</tspan><tspan fill="#8B949E">,</tspan> <tspan fill="#A5D6FF">"Python"</tspan><tspan fill="#8B949E">],</tspan>
+  </text>
+  <text x="804" y="234" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
+    <tspan fill="#8B949E">};</tspan>
+  </text>
+</svg>
